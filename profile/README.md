@@ -15,7 +15,7 @@ account, no phone number and no company holding your messages.
 selfchat is free and open source, under the AGPL-3.0. Every part of it,
 the app and every server, is here to read, build, run yourself and improve.
 
-**[Download selfchat](https://github.com/selfchat/client-releases/releases/latest)** for Windows, macOS and Linux. iPhone and Android are on the way.
+**[Download selfchat](https://github.com/selfchat/client/releases/latest)** for Windows, macOS and Linux. iPhone and Android are on the way.
 
 ## The repositories
 
@@ -27,7 +27,6 @@ the app and every server, is here to read, build, run yourself and improve.
 | [community-server](https://github.com/selfchat/community-server) | The community server: channels, voice channels, members and roles |
 | [gif-relay](https://github.com/selfchat/gif-relay) | The GIF relay: GIF search without telling anyone who's searching |
 | [website](https://github.com/selfchat/website) | The landing page and guides |
-| [client-releases](https://github.com/selfchat/client-releases), [mailbox-server-releases](https://github.com/selfchat/mailbox-server-releases), [community-server-releases](https://github.com/selfchat/community-server-releases) | Downloads, built from the source by GitHub Actions |
 
 ## Built on
 
